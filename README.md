@@ -68,6 +68,11 @@
   <a href="#work" class="btn">View My Work</a>
 </header>
 
+<video width="100%" controls>
+  <source src="demo.mp4" type="video/mp4">
+  Your browser does not support video playback.
+</video>
+
 <section>
   <h2>🧠 What I Do</h2>
   <div class="grid">
