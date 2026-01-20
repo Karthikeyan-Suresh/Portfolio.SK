@@ -61,7 +61,7 @@
 <body>
 
 <header>
-  <h1>Karthik UX Studio</h1>
+  <h1>Karthikeyan Suresh</h1>
   <p>
     UI/UX Designer crafting high-conversion mobile & web experiences for fintech, SaaS, and startups worldwide.
   </p>
